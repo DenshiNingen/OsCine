@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.wav
+*.mp3
+*.mp4
+.DS_Store
+.venv/
+env/
+venv/
+*.egg-info/
+dist/
+build/
+test_video.mp4
+output.mp3
